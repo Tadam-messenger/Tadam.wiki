@@ -56,4 +56,4 @@ This Privacy Policy may be updated from time to time. The most current version w
 
 For any questions regarding this Privacy Policy or the application, please contact:
 
-# [tadammessenger@proton.me](mailto:tadammessenger@proton.me)
+**[tadammessenger@proton.me](mailto:tadammessenger@proton.me)**

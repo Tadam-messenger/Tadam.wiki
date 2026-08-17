@@ -1,0 +1,59 @@
+**Effective Date:** August 15, 2026
+
+Tadam is a safe and convenient instant messaging application for messaging and calls.
+
+By using the application, you agree to this Privacy Policy.
+
+## 1. Information We Collect
+
+Depending on the features you use, the application may process:
+
+- user name;
+- phone number;
+- profile photo;
+- application settings;
+- technical device information (device model, operating system version, application version);
+- diagnostic information required to maintain application stability and troubleshoot issues.
+
+The application does not collect personal information unrelated to its intended functionality.
+
+## 2. How We Use Information
+
+- authenticate users;
+- improve application performance and reliability;
+- provide technical support.
+
+## 3. Information Sharing
+
+We do not sell or disclose personal information to third parties.
+
+Information may only be shared:
+
+- with infrastructure and service providers required for operating the application;
+- where required by applicable law.
+
+## 4. Data Storage
+
+User information is processed and stored within Tadam servers within the period of existing the Tadam’s account.
+
+## 5. Security
+
+We implement appropriate technical and organizational measures to protect information against unauthorized access, disclosure, alteration or destruction.
+
+Data transmission is performed using secure communication channels.
+
+## 6. User Rights
+
+- request information regarding the processing of personal data;
+- request correction of inaccurate information;
+- request deletion of data where permitted by applicable law.
+
+## 7. Changes to this Privacy Policy
+
+This Privacy Policy may be updated from time to time. The most current version will always be available on this page.
+
+## 8. Contact
+
+For any questions regarding this Privacy Policy or the application, please contact:
+
+**[tadammessenger@proton.me](mailto:tadammessenger@proton.me)**
